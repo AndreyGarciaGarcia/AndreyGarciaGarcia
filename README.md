@@ -56,6 +56,19 @@ Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), con conoc
 
 ---
 
+## 🧰 Competencias técnicas
+
+- **Programación:** Java, JavaScript, PHP, HTML, CSS, Python
+- **Backend y aplicaciones:** Spring (formación), APIs REST, POO, Android
+- **Frontend:** HTML5, CSS3
+- **Bases de datos:** SQL, MySQL
+- **Herramientas:** Git, GitHub, IntelliJ IDEA, Visual Studio Code, XAMPP
+- **Metodologías:** Scrum, Kanban, Waterfall
+- **Inteligencia artificial:** ChatGPT, OpenCode, Claude Code, Copilot
+- **Idiomas:** Español nativo, Inglés B1
+
+---
+
 ## 🚀 Proyectos destacados
 
 | Proyecto | Descripción | Tech | Enlace |
@@ -67,7 +80,7 @@ Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), con conoc
 
 ---
 
-## 💼 Experiencia
+## 💼 Experiencia">
 
 | Puesto | Empresa | Periodo |
 |---|---|---|
@@ -96,6 +109,16 @@ Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), con conoc
 ## 🤝 Aptitudes
 
 Aprendizaje autónomo · Trabajo en equipo · Resolución de problemas · Atención al detalle · Organización · Responsabilidad · Adaptación al cambio
+
+---
+
+## 📊 Estadísticas de GitHub
+
+![Andrey's GitHub stats](https://github-readme-stats.vercel.app/api?username=AndreyGarciaGarcia&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AndreyGarciaGarcia&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AndreyGarciaGarcia&theme=tokyonight&hide_border=true)
 
 ---
 
