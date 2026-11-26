@@ -11,15 +11,7 @@
 
 ## 🧑‍💻 Sobre mí
 
-Soy Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), con formación en programación orientada a objetos con Java, desarrollo de aplicaciones y tecnologías web.
-
-Cuento con conocimientos de Java, Spring, SQL, MySQL, APIs REST, JavaScript, PHP, HTML5 y CSS3, así como experiencia utilizando herramientas de control de versiones como Git y GitHub.
-
-Actualmente estoy profundizando en el desarrollo backend con Java y Spring mediante proyectos personales, reforzando mis conocimientos de programación, lógica de negocio, arquitectura de aplicaciones y buenas prácticas de desarrollo.
-
-También cuento con experiencia en desarrollo y mantenimiento web, soporte técnico IT y resolución de incidencias de hardware y software.
-
-Mi objetivo es incorporarme a un equipo de desarrollo de software en el que pueda aportar mis conocimientos, seguir creciendo profesionalmente y participar en el desarrollo de aplicaciones y proyectos tecnológicos reales.
+Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), con conocimientos en **Java**, **Spring**, **SQL**, **MySQL** y **APIs REST**, además de **HTML5**, **CSS3**, **JavaScript** y **PHP**. Experiencia en desarrollo web y soporte técnico IT. Actualmente profundizo en desarrollo backend mediante práctica y proyectos personales, con interés en el desarrollo y mantenimiento de aplicaciones.
 
 ---
 
@@ -64,7 +56,18 @@ Mi objetivo es incorporarme a un equipo de desarrollo de software en el que pued
 
 ---
 
-## 💼 Experiencia
+## 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Tech | Enlace |
+|---|---|---|---|
+| **Calculadora** | Calculadora web sencilla con operaciones básicas, decimales, `DEL`/`AC` y aviso al dividir entre cero. Interfaz adaptable. | HTML · CSS · JavaScript | [Ver repo](https://github.com/AndreyGarciaGarcia/Calculadora) |
+| **MotorPress (revista-coches)** | Revista digital + catálogo de 30 vehículos: portada, noticias con comentarios, fichas técnicas, filtros, comparador, buscador global, API REST v1 y panel de administración blindado (contraseña + clave maestra + TOTP). | PHP 8 · MySQL 8 · JS vanilla · CSS | [Ver repo](https://github.com/AndreyGarciaGarcia/revista-coches) |
+| **Gestor de Tareas** | Aplicación de escritorio para crear, listar, completar y eliminar tareas con prioridad y fecha límite; recuento por estado. | Java · Swing · MySQL · JDBC · JUnit 4 | [Ver repo](https://github.com/AndreyGarciaGarcia/gestor-tareas) |
+| **GestorInventario** | Gestión de inventario en 5 fases: CLI Java, API REST Spring Boot, frontend React y Angular, y Dockerización. Tests y documentación Swagger. | Java · Spring Boot · React · Angular · Docker · MySQL | [Ver repo](https://github.com/AndreyGarciaGarcia/GestorInventario) |
+
+---
+
+## 💼 Experiencia">
 
 | Puesto | Empresa | Periodo |
 |---|---|---|
