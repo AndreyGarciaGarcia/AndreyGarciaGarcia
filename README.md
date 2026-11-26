@@ -99,16 +99,6 @@ Aprendizaje autónomo · Trabajo en equipo · Resolución de problemas · Atenci
 
 ---
 
-## 📊 Estadísticas de GitHub
-
-![Andrey's GitHub stats](https://github-readme-stats.vercel.app/api?username=AndreyGarciaGarcia&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AndreyGarciaGarcia&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AndreyGarciaGarcia&theme=tokyonight&hide_border=true)
-
----
-
 ## 📫 Contacto
 
 - 📧 Email: [andreygg300@gmail.com](mailto:andreygg300@gmail.com)
