@@ -11,7 +11,15 @@
 
 ## 🧑‍💻 Sobre mí
 
-Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), con conocimientos en **Java**, **Spring**, **SQL**, **MySQL** y **APIs REST**, además de **HTML5**, **CSS3**, **JavaScript** y **PHP**. Experiencia en desarrollo web y soporte técnico IT. Actualmente profundizo en desarrollo backend mediante práctica y proyectos personales, con interés en el desarrollo y mantenimiento de aplicaciones.
+Soy Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), con formación en programación orientada a objetos con Java, desarrollo de aplicaciones y tecnologías web.
+
+Cuento con conocimientos de Java, Spring, SQL, MySQL, APIs REST, JavaScript, PHP, HTML5 y CSS3, así como experiencia utilizando herramientas de control de versiones como Git y GitHub.
+
+Actualmente estoy profundizando en el desarrollo backend con Java y Spring mediante proyectos personales, reforzando mis conocimientos de programación, lógica de negocio, arquitectura de aplicaciones y buenas prácticas de desarrollo.
+
+También cuento con experiencia en desarrollo y mantenimiento web, soporte técnico IT y resolución de incidencias de hardware y software.
+
+Mi objetivo es incorporarme a un equipo de desarrollo de software en el que pueda aportar mis conocimientos, seguir creciendo profesionalmente y participar en el desarrollo de aplicaciones y proyectos tecnológicos reales.
 
 ---
 
