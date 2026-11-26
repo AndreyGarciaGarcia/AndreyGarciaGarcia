@@ -67,7 +67,7 @@ Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), con conoc
 
 ---
 
-## 💼 Experiencia">
+## 💼 Experiencia
 
 | Puesto | Empresa | Periodo |
 |---|---|---|
