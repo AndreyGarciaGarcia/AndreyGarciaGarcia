@@ -66,18 +66,6 @@ Actualmente estoy ampliando mis conocimientos mediante formación continua y pro
 
 ---
 
-## 🚀 Sobre mí
-
-- 🎓 Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM).
-- 💻 Interesado en el desarrollo backend con Java y Spring.
-- 🌐 Conocimientos de desarrollo web y APIs REST.
-- 🗄️ Experiencia trabajando con bases de datos SQL y MySQL.
-- 🛠️ Utilizo Git y GitHub para gestionar y versionar mis proyectos.
-- 📚 Aprendiendo continuamente y desarrollando proyectos para mejorar mis habilidades.
-- 🎯 Mi objetivo es incorporarme al sector tecnológico y crecer como desarrollador de software.
-
----
-
 ## 🛠️ Tecnologías y herramientas
 
 ### Lenguajes de programación
