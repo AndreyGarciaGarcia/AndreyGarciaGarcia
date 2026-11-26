@@ -91,15 +91,6 @@ Aplicaciones y ejercicios centrados en el diseño, gestión y manipulación de b
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AndreyGarciaGarcia&show_icons=true&theme=tokyonight&hide_border=true&locale=es" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndreyGarciaGarcia&layout=compact&theme=tokyonight&hide_border=true&locale=es" height="165" />
-</p>
-
----
-
 ## 📫 Contacto
 
 <p align="left">
