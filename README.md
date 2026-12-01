@@ -1,93 +1,76 @@
-# 👋 Hola, soy Andrey García
+# Andrey García García
 
-### 💻 Desarrollador Java | Backend | Desarrollo Web
+👨‍💻 **Desarrollador Junior | Backend Java | Desarrollo Web**
 
-Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), interesado en el desarrollo de software, especialmente en **Java, backend, APIs REST y bases de datos**.
+Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), apasionado por construir software funcional y eficiente. Me especializo en desarrollo backend con **Java**, **Spring**, **APIs REST** y bases de datos **SQL/MySQL**, complementado con desarrollo web moderno.
 
-Actualmente estoy ampliando mis conocimientos mediante formación continua y proyectos personales, con el objetivo de mejorar mis habilidades técnicas, construir aplicaciones reales y crecer profesionalmente como desarrollador.
+Actualmente estoy ampliando mis conocimientos mediante formación continua y proyectos personales, con el objetivo de crear aplicaciones reales y crecer profesionalmente en el sector tecnológico.
 
 ---
 
 ## 🚀 Sobre mí
 
-- 🎓 Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM).
-- 💻 Interesado en el desarrollo backend con Java y Spring.
-- 🌐 Conocimientos de desarrollo web y APIs REST.
-- 🗄️ Experiencia trabajando con bases de datos SQL y MySQL.
-- 🛠️ Utilizo Git y GitHub para gestionar y versionar mis proyectos.
-- 📚 Aprendiendo continuamente y desarrollando proyectos para mejorar mis habilidades.
-- 🎯 Mi objetivo es incorporarme al sector tecnológico y crecer como desarrollador de software.
+- 🎓 Técnico Superior en DAM (Desarrollo de Aplicaciones Multiplataforma).
+- ☕ Enfocado en backend con Java y Spring Boot.
+- 🌐 Desarrollo web y consumo de APIs REST.
+- 🗄️ Diseño y gestión de bases de datos SQL y MySQL.
+- 🛠️ Control de versiones con Git y GitHub.
+- 💻 IntelliJ IDEA y Visual Studio Code como entornos principales.
+- 📚 Aprendizaje autónomo y mejora constante.
 
 ---
 
 ## 🛠️ Tecnologías y herramientas
 
-### Lenguajes de programación
+**Lenguajes de programación**
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-### Desarrollo web
+**Desarrollo web**
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 
-### Backend y bases de datos
+**Backend y bases de datos**
 
-<p>
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge" />
-</p>
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 
-### Herramientas
+**Herramientas**
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 📂 Proyectos
+## 📂 Proyectos destacados
 
 ### 🌐 [Portfolio Personal](https://github.com/AndreyGarciaGarcia/portfolio)
+Portfolio web personal con presentación de perfil, habilidades, trayectoria y contacto.  
+**Tecnologías:** React, Vite, JavaScript, CSS, Framer Motion.
 
-Portfolio web personal donde presento mi perfil, habilidades, proyectos y trayectoria como desarrollador.
-
-**Tecnologías:** HTML, CSS, JavaScript.
-
----
-
-### ☕ Proyectos Java
-
-Aplicaciones y proyectos desarrollados con Java para poner en práctica programación orientada a objetos, estructuras de datos, lógica de programación y buenas prácticas de desarrollo.
-
-**Tecnologías:** Java.
-
----
+### ☕ JavaExercises
+Colección de ejercicios y aplicaciones en Java para practicar POO, estructuras de datos, polimorfismo y buenas prácticas de desarrollo.  
+**Tecnologías:** Java, IntelliJ IDEA.
 
 ### 🔌 Proyectos Backend
-
-Proyectos enfocados en el desarrollo backend, creación de APIs REST, lógica de negocio y conexión con bases de datos.
-
-**Tecnologías:** Java, Spring Boot, SQL.
+Desarrollo de APIs REST, lógica de negocio y conexión con bases de datos relacionales.  
+**Tecnologías:** Java, Spring Boot, SQL, MySQL.
 
 ---
 
-### 🗄️ Proyectos de bases de datos
+## 📈 Estadísticas de GitHub
 
-Aplicaciones y ejercicios centrados en el diseño, gestión y manipulación de bases de datos relacionales.
-
-**Tecnologías:** SQL, MySQL.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AndreyGarciaGarcia&show_icons=true&theme=dark" alt="GitHub stats" />
+</p>
 
 ---
 
@@ -97,7 +80,6 @@ Aplicaciones y ejercicios centrados en el diseño, gestión y manipulación de b
   <a href="https://www.linkedin.com/in/andrey-garc%C3%ADa-garc%C3%ADa-8ba29b302/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-
   <a href="mailto:andreygg300@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
