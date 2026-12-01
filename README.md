@@ -56,10 +56,6 @@ Actualmente estoy ampliando mis conocimientos mediante formación continua y pro
 Portfolio web personal con presentación de perfil, habilidades, trayectoria y contacto.  
 **Tecnologías:** React, Vite, JavaScript, CSS, Framer Motion.
 
-### ☕ JavaExercises
-Colección de ejercicios y aplicaciones en Java para practicar POO, estructuras de datos, polimorfismo y buenas prácticas de desarrollo.  
-**Tecnologías:** Java, IntelliJ IDEA.
-
 ### 🔌 Proyectos Backend
 Desarrollo de APIs REST, lógica de negocio y conexión con bases de datos relacionales.  
 **Tecnologías:** Java, Spring Boot, SQL, MySQL.
