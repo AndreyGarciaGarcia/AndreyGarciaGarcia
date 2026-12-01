@@ -62,14 +62,6 @@ Desarrollo de APIs REST, lógica de negocio y conexión con bases de datos relac
 
 ---
 
-## 📈 Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AndreyGarciaGarcia&show_icons=true&theme=dark" alt="GitHub stats" />
-</p>
-
----
-
 ## 📫 Contacto
 
 <p align="left">
