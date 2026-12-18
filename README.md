@@ -74,16 +74,6 @@ Actualmente amplío conocimientos con formación continua y proyectos personales
 | 🧮 [Calculadora](https://github.com/AndreyGarciaGarcia/Calculadora) | Calculadora web | HTML · CSS · JavaScript |
 | ✅ [gestor-tareas](https://github.com/AndreyGarciaGarcia/gestor-tareas) | Gestor de tareas en Java aplicando programación orientada a objetos | Java |
 
-## 📊 Mi GitHub en números
-
-<div align="center">
-
-![Estadísticas](https://github-readme-stats.vercel.app/api?username=AndreyGarciaGarcia&show_icons=true&hide_border=true&theme=transparent&title_color=2496ed&icon_color=2496ed&text_color=52606d)
-
-![Racha](https://github-readme-streak-stats.herokuapp.com/?user=AndreyGarciaGarcia&hide_border=true&theme=transparent&ring=2496ed&fire=2496ed&currStreakLabel=2496ed)
-
-</div>
-
 ## 📫 Contacto
 
 <div align="center">
