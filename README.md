@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d91,100:2496ed&height=110&section=header&text=Andrey%20Garc%C3%ADa%20Garc%C3%ADa&fontSize=38&fontColor=ffffff&fontAlignY=55&desc=Desarrollador%20Junior%20%C2%B7%20Backend%20Java%20%26%20Desarrollo%20Web&descAlignY=78&descSize=16" alt="cabecera" />
+# Andrey García García
 
-👨‍💻 **Desarrollador Junior** · ☕ Backend Java · 🌐 Desarrollo Web
+**Desarrollador Junior · Backend Java · Desarrollo Web**
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Ver-0A66C2?style=for-the-badge)](https://github.com/AndreyGarciaGarcia/portfolio)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrey-garc%C3%ADa-garc%C3%ADa-8ba29b302/)
 [![Email](https://img.shields.io/badge/Email-Escribir-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreygg300@gmail.com)
 
-![Visitas](https://komarev.com/ghpvc/?username=AndreyGarciaGarcia&style=flat-square&color=2496ed&label=visitas)
-
 </div>
+
+---
 
 ## 👋 Hola, soy Andrey
 
