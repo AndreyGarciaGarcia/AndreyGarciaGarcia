@@ -10,9 +10,7 @@
 
 </div>
 
----
-
-## 👋 Hola, soy Andrey
+## 👋 Sobre mí
 
 Técnico Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)**, apasionado por construir software funcional y eficiente. Me especializo en backend con **Java**, **Spring**, **APIs REST** y bases de datos **SQL/MySQL**, sin olvidar el desarrollo web moderno.
 
@@ -64,12 +62,17 @@ Actualmente amplío conocimientos con formación continua y proyectos personales
 
 > Poco a poco: primero una cosa bien, después la siguiente. 🌿
 
-## 📂 Proyectos destacados
+## 📂 Proyectos
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| 🌐 [Portfolio Personal](https://github.com/AndreyGarciaGarcia/portfolio) | Mi web de presentación: perfil, habilidades, trayectoria y contacto | React · Vite · JavaScript · CSS · Framer Motion |
-| 🔌 Proyectos Backend | APIs REST, lógica de negocio y conexión con bases de datos relacionales | Java · Spring Boot · SQL · MySQL |
+| 🌐 [portfolio](https://github.com/AndreyGarciaGarcia/portfolio) | Mi web personal: perfil, habilidades, trayectoria y contacto | React · Vite · JavaScript · CSS · Framer Motion |
+| 🔐 [Laboratorio-de-cifrado](https://github.com/AndreyGarciaGarcia/Laboratorio-de-cifrado) | Laboratorio de cifrado: César, Vigenère y AES-GCM explicados paso a paso | React · Python (FastAPI) · Ruby CLI · Docker |
+| 🃏 [Expanding-card](https://github.com/AndreyGarciaGarcia/Expanding-card) | Tarjetas expandibles con HTML, CSS y JavaScript puros | HTML · CSS · JavaScript |
+| 📦 [inventario-productos](https://github.com/AndreyGarciaGarcia/inventario-productos) | Aplicación de inventario de productos | JavaScript |
+| 👥 [gestor-de-usuarios](https://github.com/AndreyGarciaGarcia/gestor-de-usuarios) | Panel de gestión de usuarios | JavaScript |
+| 🧮 [Calculadora](https://github.com/AndreyGarciaGarcia/Calculadora) | Calculadora web | HTML · CSS · JavaScript |
+| ✅ [gestor-tareas](https://github.com/AndreyGarciaGarcia/gestor-tareas) | Gestor de tareas en Java aplicando programación orientada a objetos | Java |
 
 ## 📊 Mi GitHub en números
 
