@@ -1,79 +1,95 @@
-# Andrey García García
+<div align="center">
 
-👨‍💻 **Desarrollador Junior | Backend Java | Desarrollo Web**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d91,100:2496ed&height=110&section=header&text=Andrey%20Garc%C3%ADa%20Garc%C3%ADa&fontSize=38&fontColor=ffffff&fontAlignY=55&desc=Desarrollador%20Junior%20%C2%B7%20Backend%20Java%20%26%20Desarrollo%20Web&descAlignY=78&descSize=16" alt="cabecera" />
 
-Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), apasionado por construir software funcional y eficiente. Me especializo en desarrollo backend con **Java**, **Spring**, **APIs REST** y bases de datos **SQL/MySQL**, complementado con desarrollo web moderno.
+👨‍💻 **Desarrollador Junior** · ☕ Backend Java · 🌐 Desarrollo Web
 
-Actualmente estoy ampliando mis conocimientos mediante formación continua y proyectos personales, con el objetivo de crear aplicaciones reales y crecer profesionalmente en el sector tecnológico.
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Ver-0A66C2?style=for-the-badge)](https://github.com/AndreyGarciaGarcia/portfolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrey-garc%C3%ADa-garc%C3%ADa-8ba29b302/)
+[![Email](https://img.shields.io/badge/Email-Escribir-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreygg300@gmail.com)
 
----
+![Visitas](https://komarev.com/ghpvc/?username=AndreyGarciaGarcia&style=flat-square&color=2496ed&label=visitas)
 
-## 🚀 Sobre mí
+</div>
 
-- 🎓 Técnico Superior en DAM (Desarrollo de Aplicaciones Multiplataforma).
-- ☕ Enfocado en backend con Java y Spring Boot.
+## 👋 Hola, soy Andrey
+
+Técnico Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)**, apasionado por construir software funcional y eficiente. Me especializo en backend con **Java**, **Spring**, **APIs REST** y bases de datos **SQL/MySQL**, sin olvidar el desarrollo web moderno.
+
+Actualmente amplío conocimientos con formación continua y proyectos personales: mi objetivo es crear aplicaciones reales y crecer profesionalmente en el sector tecnológico.
+
+- 🎓 Técnico Superior en DAM.
+- ☕ Backend con Java y Spring Boot.
 - 🌐 Desarrollo web y consumo de APIs REST.
 - 🗄️ Diseño y gestión de bases de datos SQL y MySQL.
-- 🛠️ Control de versiones con Git y GitHub.
-- 💻 IntelliJ IDEA y Visual Studio Code como entornos principales.
+- 🛠️ Git y GitHub como día a día.
+- 💻 IntelliJ IDEA y VS Code como entornos principales.
 - 📚 Aprendizaje autónomo y mejora constante.
 
----
+## 🧰 Tecnologías y herramientas
 
-## 🛠️ Tecnologías y herramientas
-
-**Lenguajes de programación**
+**Lenguajes**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-**Desarrollo web**
+**Backend y datos**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+**Frontend**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-
-**Backend y bases de datos**
-
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 
 **Herramientas**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
----
+## 🌱 Aprendiendo ahora
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+> Poco a poco: primero una cosa bien, después la siguiente. 🌿
 
 ## 📂 Proyectos destacados
 
-### 🌐 [Portfolio Personal](https://github.com/AndreyGarciaGarcia/portfolio)
-Portfolio web personal con presentación de perfil, habilidades, trayectoria y contacto.  
-**Tecnologías:** React, Vite, JavaScript, CSS, Framer Motion.
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| 🌐 [Portfolio Personal](https://github.com/AndreyGarciaGarcia/portfolio) | Mi web de presentación: perfil, habilidades, trayectoria y contacto | React · Vite · JavaScript · CSS · Framer Motion |
+| 🔌 Proyectos Backend | APIs REST, lógica de negocio y conexión con bases de datos relacionales | Java · Spring Boot · SQL · MySQL |
 
-### 🔌 Proyectos Backend
-Desarrollo de APIs REST, lógica de negocio y conexión con bases de datos relacionales.  
-**Tecnologías:** Java, Spring Boot, SQL, MySQL.
+## 📊 Mi GitHub en números
 
----
+<div align="center">
+
+![Estadísticas](https://github-readme-stats.vercel.app/api?username=AndreyGarciaGarcia&show_icons=true&hide_border=true&theme=transparent&title_color=2496ed&icon_color=2496ed&text_color=52606d)
+
+![Racha](https://github-readme-streak-stats.herokuapp.com/?user=AndreyGarciaGarcia&hide_border=true&theme=transparent&ring=2496ed&fire=2496ed&currStreakLabel=2496ed)
+
+</div>
 
 ## 📫 Contacto
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/andrey-garc%C3%ADa-garc%C3%ADa-8ba29b302/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:andreygg300@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrey-garc%C3%ADa-garc%C3%ADa-8ba29b302/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreygg300@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AndreyGarciaGarcia)
+
+</div>
 
 <p align="center">
   <i>Siempre aprendiendo, siempre construyendo.</i> 🚀
